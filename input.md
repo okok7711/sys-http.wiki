@@ -42,4 +42,4 @@ Taken from [switchbrew/libnx](https://github.com/switchbrew/libnx/blob/master/nx
 | Verification      | 1 << 29      |
 
 ## Example
-`curl -X POST -F 'keys=1' http://192.168.178.70:8080/input`
+`curl -X POST -H 'Accept: */*' -H 'Accept-Encoding: gzip, deflate' -H 'Connection: keep-alive' -H 'Content-Type: application/x-www-form-urlencoded' -d keys=1 http://192.168.178.70:8080/input`
